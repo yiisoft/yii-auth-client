@@ -32,7 +32,7 @@ interface AuthClientInterface
     public function getUserAttributes(): array;
 
     /**
-     * The Client id is publically visible in button urls
+     * The Client id is publicly visible in button urls
      * The Client secret must not be made available publically => exclude from interface
      *
      * @return string
